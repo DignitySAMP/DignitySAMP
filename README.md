@@ -1,8 +1,12 @@
 # 👋 Hi there
 
-I currently work as a Full Stack Developer specializing in web and mobile applications. My journey into software development began in early 2012, fueled by my passion for video games. 
+I'm a passionate Full Stack Developer from Belgium, building everything from CRM applications to full-fledged ERP systems.
 
-After managing my own communities and projects for over a decade, I decided to turn my lifelong passion into a career and pursued software development in 2023 from which I graduated magna cum laude in 2025.
+My journey into software development began in 2012, fueled by my passion for video games. With over 12 years of self-taught experience and 3 years of professional experience, I've turned my lifelong hobby into a career.
+
+In my free time, you'll find me building personal projects, exploring new technologies, and tackling interesting challenges. 
+
+**Ask me anything about TypeScript, PHP, or Rust!** I'm always happy to exchange ideas, challenge perspectives, and learn from like-minded developers.
 
 [![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#)
 [![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)](#)
